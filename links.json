@@ -1,0 +1,72 @@
+{
+    "links": [
+        {
+            "title": "1 Главная",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/"
+        },
+        {
+            "title": "2 Каталог",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/catalog.html"
+        },
+        {
+            "title": "2-1 Каталог_подкатегория",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/catalog_subcategory.html"
+        },
+        {
+            "title": "2-2 Карточка товара",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/page_product.html"
+        },
+        {
+            "title": "2-3 Карточка весового товара",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/page_product_mass.html"
+        },
+        {
+            "title": "2-4 Карточка товара со скидкой",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/page_product_mass_discount.html"
+        },
+        {
+            "title": "3 Корзина",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/basket.html"
+        },
+        {
+            "title": "4 Заказ",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/order.html"
+        },
+        {
+            "title": "5 Личный кабинет",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/account.html"
+        },
+        {
+            "title": "6 О компании",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/about.html"
+        },
+        {
+            "title": "7 Производство",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/production.html"
+        },
+        {
+            "title": "8 Фудмолл",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/foodmall.html"
+        },
+        {
+            "title": "9 Рецепты",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/recipes.html"
+        },
+        {
+            "title": "9-1 Рецепт полный",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/recipes_single.html"
+        },
+        {
+            "title": "10 Новости",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/news.html"
+        },
+        {
+            "title": "10-1 Новости полный",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/news-single.html"
+        },
+        {
+            "title": "11 Мероприятия",
+            "href": "https://khlebanton.github.io/kamchatckiy-dom/events.html"
+        }
+    ]
+}
